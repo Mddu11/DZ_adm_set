@@ -174,11 +174,3 @@ docker compose config
 - GitHub Actions автоматически запускает тесты и проверяет конфигурацию Compose после отправки изменений в репозиторий.
 
 Конфигурации стенда хранятся в Git. Автоматическое развертывание в удалённую среду в этой учебной работе не настраивается; CI проверяет проект, а запуск выполняется локально.
-
-## 12. Источники
-
-1. Nginx Documentation. *Module ngx_http_proxy_module* — описание `proxy_pass`, `proxy_cache` и `proxy_cache_valid`: https://nginx.org/en/docs/http/ngx_http_proxy_module.html
-2. Docker Documentation. *Docker Compose*: https://docs.docker.com/compose/
-3. Docker Documentation. *Interpolation in Compose files*: https://docs.docker.com/reference/compose-file/interpolation/
-4. Python Documentation. *time — Time access and conversions* — описание `time.perf_counter()`: https://docs.python.org/3/library/time.html
-5. GitHub Docs. *Building and testing Python*: https://docs.github.com/en/actions/tutorials/build-and-test-code/python
