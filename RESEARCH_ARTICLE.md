@@ -55,11 +55,3 @@ Nginx часто используют как обратный прокси-се�
 ## Вывод
 
 Эксперимент позволяет проверить влияние кэширования на повторные GET-запросы в одинаковом локальном окружении. Главным подтверждением результата являются измерения времени и счётчик обращений к backend-приложению. Для окончательного вывода нужно использовать таблицу и диаграмму, полученные после запуска стенда на компьютере автора. Исследование ограничено одним локальным сервисом и последовательными запросами, поэтому его результаты нельзя напрямую переносить на большие распределённые системы.
-
-## Источники
-
-1. Nginx Documentation. Module ngx_http_proxy_module. https://nginx.org/en/docs/http/ngx_http_proxy_module.html
-2. Docker Documentation. Docker Compose. https://docs.docker.com/compose/
-3. Docker Documentation. Interpolation. https://docs.docker.com/reference/compose-file/interpolation/
-4. Python Documentation. time — Time access and conversions. https://docs.python.org/3/library/time.html
-5. GitHub Docs. Building and testing Python. https://docs.github.com/en/actions/tutorials/build-and-test-code/python
